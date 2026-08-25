@@ -1,6 +1,7 @@
 import socket
 
 class RDTReceiver:
+    # Enter your specific port info
     def __init__(self, port=12016):
         """
         Initializes the receiver configuration.
@@ -8,7 +9,6 @@ class RDTReceiver:
         """
         self.port = port
         self.server_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-        # Bind to assigned team port range (Team 4: 12016-12020)
         self.server_socket.bind(("0.0.0.0", self.port))
         self.expected_sequence = 0
         self.size = 1024
