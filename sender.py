@@ -2,6 +2,7 @@ import socket
 import random
 
 class Phase3_Sender:
+    # Enter your own IP and port info
     def __init__(self, server_ip="10.200.1.60", port=12016):
         """
         Initializes the sender configuration.
